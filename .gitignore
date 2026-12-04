@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Build Output
+dist/
+build/
+.next/
+out/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Coverage
+coverage/
+.nyc_output/
+
+# TypeScript
+*.tsbuildinfo
+
+# Prisma
+prisma/dev.db
+prisma/dev.db-journal
+
+# Redis
+dump.rdb
+
+# Docker
+docker-data/
+
+# Cache
+.cache/
+.temp/
+tmp/
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Generated Files
+generated/
+
+# Testing
+playwright-report/
+test-results/
+
+# Misc
+*.local
+
+# Benchmark Reports
+Backend/reports/

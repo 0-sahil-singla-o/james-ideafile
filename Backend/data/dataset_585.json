@@ -1,0 +1,2927 @@
+[
+  {
+    "id": 1,
+    "query": "tokyo",
+    "expectedSubcategory": "1A"
+  },
+  {
+    "id": 2,
+    "query": "paris",
+    "expectedSubcategory": "1A"
+  },
+  {
+    "id": 3,
+    "query": "dubai",
+    "expectedSubcategory": "1A"
+  },
+  {
+    "id": 4,
+    "query": "singapore",
+    "expectedSubcategory": "1A"
+  },
+  {
+    "id": 5,
+    "query": "london",
+    "expectedSubcategory": "1A"
+  },
+  {
+    "id": 6,
+    "query": "grand canyon",
+    "expectedSubcategory": "1B"
+  },
+  {
+    "id": 7,
+    "query": "niagara falls",
+    "expectedSubcategory": "1B"
+  },
+  {
+    "id": 8,
+    "query": "mount everest",
+    "expectedSubcategory": "1B"
+  },
+  {
+    "id": 9,
+    "query": "sahara desert",
+    "expectedSubcategory": "1B"
+  },
+  {
+    "id": 10,
+    "query": "amazon rainforest",
+    "expectedSubcategory": "1B"
+  },
+  {
+    "id": 11,
+    "query": "kitchen",
+    "expectedSubcategory": "1C"
+  },
+  {
+    "id": 12,
+    "query": "apartment",
+    "expectedSubcategory": "1C"
+  },
+  {
+    "id": 13,
+    "query": "skyscraper",
+    "expectedSubcategory": "1C"
+  },
+  {
+    "id": 14,
+    "query": "corridor",
+    "expectedSubcategory": "1C"
+  },
+  {
+    "id": 15,
+    "query": "lounge",
+    "expectedSubcategory": "1C"
+  },
+  {
+    "id": 16,
+    "query": "usa",
+    "expectedSubcategory": "1D"
+  },
+  {
+    "id": 17,
+    "query": "france",
+    "expectedSubcategory": "1D"
+  },
+  {
+    "id": 18,
+    "query": "japan",
+    "expectedSubcategory": "1D"
+  },
+  {
+    "id": 19,
+    "query": "canada",
+    "expectedSubcategory": "1D"
+  },
+  {
+    "id": 20,
+    "query": "mexico",
+    "expectedSubcategory": "1D"
+  },
+  {
+    "id": 21,
+    "query": "mars",
+    "expectedSubcategory": "1E"
+  },
+  {
+    "id": 22,
+    "query": "jupiter",
+    "expectedSubcategory": "1E"
+  },
+  {
+    "id": 23,
+    "query": "saturn",
+    "expectedSubcategory": "1E"
+  },
+  {
+    "id": 24,
+    "query": "galaxy",
+    "expectedSubcategory": "1E"
+  },
+  {
+    "id": 25,
+    "query": "supernova",
+    "expectedSubcategory": "1E"
+  },
+  {
+    "id": 26,
+    "query": "louvre",
+    "expectedSubcategory": "1F"
+  },
+  {
+    "id": 27,
+    "query": "smithsonian",
+    "expectedSubcategory": "1F"
+  },
+  {
+    "id": 28,
+    "query": "moma",
+    "expectedSubcategory": "1F"
+  },
+  {
+    "id": 29,
+    "query": "sydney opera house",
+    "expectedSubcategory": "1F"
+  },
+  {
+    "id": 30,
+    "query": "british museum",
+    "expectedSubcategory": "1F"
+  },
+  {
+    "id": 31,
+    "query": "chanel",
+    "expectedSubcategory": "2A"
+  },
+  {
+    "id": 32,
+    "query": "gucci",
+    "expectedSubcategory": "2A"
+  },
+  {
+    "id": 33,
+    "query": "rolex",
+    "expectedSubcategory": "2A"
+  },
+  {
+    "id": 34,
+    "query": "cartier",
+    "expectedSubcategory": "2A"
+  },
+  {
+    "id": 35,
+    "query": "louis vuitton",
+    "expectedSubcategory": "2A"
+  },
+  {
+    "id": 36,
+    "query": "toyota",
+    "expectedSubcategory": "2C"
+  },
+  {
+    "id": 37,
+    "query": "bmw",
+    "expectedSubcategory": "2C"
+  },
+  {
+    "id": 38,
+    "query": "tesla",
+    "expectedSubcategory": "2C"
+  },
+  {
+    "id": 39,
+    "query": "ferrari",
+    "expectedSubcategory": "2C"
+  },
+  {
+    "id": 40,
+    "query": "boeing",
+    "expectedSubcategory": "2C"
+  },
+  {
+    "id": 41,
+    "query": "berkshire hathaway",
+    "expectedSubcategory": "2D"
+  },
+  {
+    "id": 42,
+    "query": "jpmorgan",
+    "expectedSubcategory": "2D"
+  },
+  {
+    "id": 43,
+    "query": "walmart",
+    "expectedSubcategory": "2D"
+  },
+  {
+    "id": 44,
+    "query": "general electric",
+    "expectedSubcategory": "2D"
+  },
+  {
+    "id": 45,
+    "query": "ibm",
+    "expectedSubcategory": "2D"
+  },
+  {
+    "id": 46,
+    "query": "nike",
+    "expectedSubcategory": "2E"
+  },
+  {
+    "id": 47,
+    "query": "adidas",
+    "expectedSubcategory": "2E"
+  },
+  {
+    "id": 48,
+    "query": "peloton",
+    "expectedSubcategory": "2E"
+  },
+  {
+    "id": 49,
+    "query": "under armour",
+    "expectedSubcategory": "2E"
+  },
+  {
+    "id": 50,
+    "query": "wwe",
+    "expectedSubcategory": "2E"
+  },
+  {
+    "id": 51,
+    "query": "marriott",
+    "expectedSubcategory": "2H"
+  },
+  {
+    "id": 52,
+    "query": "delta",
+    "expectedSubcategory": "2H"
+  },
+  {
+    "id": 53,
+    "query": "hilton",
+    "expectedSubcategory": "2H"
+  },
+  {
+    "id": 54,
+    "query": "royal caribbean",
+    "expectedSubcategory": "2H"
+  },
+  {
+    "id": 55,
+    "query": "airbnb",
+    "expectedSubcategory": "2H"
+  },
+  {
+    "id": 56,
+    "query": "mcdonalds",
+    "expectedSubcategory": "2I"
+  },
+  {
+    "id": 57,
+    "query": "starbucks",
+    "expectedSubcategory": "2I"
+  },
+  {
+    "id": 58,
+    "query": "coca-cola",
+    "expectedSubcategory": "2I"
+  },
+  {
+    "id": 59,
+    "query": "kraft",
+    "expectedSubcategory": "2I"
+  },
+  {
+    "id": 60,
+    "query": "budweiser",
+    "expectedSubcategory": "2I"
+  },
+  {
+    "id": 61,
+    "query": "cnn",
+    "expectedSubcategory": "2J"
+  },
+  {
+    "id": 62,
+    "query": "bbc",
+    "expectedSubcategory": "2J"
+  },
+  {
+    "id": 63,
+    "query": "disney",
+    "expectedSubcategory": "2J"
+  },
+  {
+    "id": 64,
+    "query": "netflix",
+    "expectedSubcategory": "2J"
+  },
+  {
+    "id": 65,
+    "query": "ted",
+    "expectedSubcategory": "2J"
+  },
+  {
+    "id": 66,
+    "query": "apple",
+    "expectedSubcategory": "2K"
+  },
+  {
+    "id": 67,
+    "query": "samsung",
+    "expectedSubcategory": "2K"
+  },
+  {
+    "id": 68,
+    "query": "google",
+    "expectedSubcategory": "2K"
+  },
+  {
+    "id": 69,
+    "query": "meta",
+    "expectedSubcategory": "2K"
+  },
+  {
+    "id": 70,
+    "query": "microsoft",
+    "expectedSubcategory": "2K"
+  },
+  {
+    "id": 71,
+    "query": "disney parks",
+    "expectedSubcategory": "2L"
+  },
+  {
+    "id": 72,
+    "query": "universal studios",
+    "expectedSubcategory": "2L"
+  },
+  {
+    "id": 73,
+    "query": "lego",
+    "expectedSubcategory": "2L"
+  },
+  {
+    "id": 74,
+    "query": "hasbro",
+    "expectedSubcategory": "2L"
+  },
+  {
+    "id": 75,
+    "query": "six flags",
+    "expectedSubcategory": "2L"
+  },
+  {
+    "id": 76,
+    "query": "glossier",
+    "expectedSubcategory": "2M"
+  },
+  {
+    "id": 77,
+    "query": "sephora",
+    "expectedSubcategory": "2M"
+  },
+  {
+    "id": 78,
+    "query": "loreal",
+    "expectedSubcategory": "2M"
+  },
+  {
+    "id": 79,
+    "query": "maybelline",
+    "expectedSubcategory": "2M"
+  },
+  {
+    "id": 80,
+    "query": "dove",
+    "expectedSubcategory": "2M"
+  },
+  {
+    "id": 81,
+    "query": "ikea",
+    "expectedSubcategory": "2N"
+  },
+  {
+    "id": 82,
+    "query": "williams sonoma",
+    "expectedSubcategory": "2N"
+  },
+  {
+    "id": 83,
+    "query": "casper",
+    "expectedSubcategory": "2N"
+  },
+  {
+    "id": 84,
+    "query": "yeti",
+    "expectedSubcategory": "2N"
+  },
+  {
+    "id": 85,
+    "query": "kitchenaid",
+    "expectedSubcategory": "2N"
+  },
+  {
+    "id": 86,
+    "query": "pampers",
+    "expectedSubcategory": "2O"
+  },
+  {
+    "id": 87,
+    "query": "fisher price",
+    "expectedSubcategory": "2O"
+  },
+  {
+    "id": 88,
+    "query": "graco",
+    "expectedSubcategory": "2O"
+  },
+  {
+    "id": 89,
+    "query": "huggies",
+    "expectedSubcategory": "2O"
+  },
+  {
+    "id": 90,
+    "query": "gerber",
+    "expectedSubcategory": "2O"
+  },
+  {
+    "id": 91,
+    "query": "harry potter",
+    "expectedSubcategory": "3A"
+  },
+  {
+    "id": 92,
+    "query": "the new york times",
+    "expectedSubcategory": "3A"
+  },
+  {
+    "id": 93,
+    "query": "marvel comics",
+    "expectedSubcategory": "3A"
+  },
+  {
+    "id": 94,
+    "query": "penguin books",
+    "expectedSubcategory": "3A"
+  },
+  {
+    "id": 95,
+    "query": "time magazine",
+    "expectedSubcategory": "3A"
+  },
+  {
+    "id": 96,
+    "query": "star wars",
+    "expectedSubcategory": "3B"
+  },
+  {
+    "id": 97,
+    "query": "marvel cinematic universe",
+    "expectedSubcategory": "3B"
+  },
+  {
+    "id": 98,
+    "query": "game of thrones",
+    "expectedSubcategory": "3B"
+  },
+  {
+    "id": 99,
+    "query": "the office",
+    "expectedSubcategory": "3B"
+  },
+  {
+    "id": 100,
+    "query": "breaking bad",
+    "expectedSubcategory": "3B"
+  },
+  {
+    "id": 101,
+    "query": "thriller album",
+    "expectedSubcategory": "3C"
+  },
+  {
+    "id": 102,
+    "query": "abbey road album",
+    "expectedSubcategory": "3C"
+  },
+  {
+    "id": 103,
+    "query": "billboard hot 100",
+    "expectedSubcategory": "3C"
+  },
+  {
+    "id": 104,
+    "query": "grammy award",
+    "expectedSubcategory": "3C"
+  },
+  {
+    "id": 105,
+    "query": "atlantic records",
+    "expectedSubcategory": "3C"
+  },
+  {
+    "id": 106,
+    "query": "minecraft",
+    "expectedSubcategory": "3E"
+  },
+  {
+    "id": 107,
+    "query": "fortnite",
+    "expectedSubcategory": "3E"
+  },
+  {
+    "id": 108,
+    "query": "the legend of zelda",
+    "expectedSubcategory": "3E"
+  },
+  {
+    "id": 109,
+    "query": "call of duty",
+    "expectedSubcategory": "3E"
+  },
+  {
+    "id": 110,
+    "query": "pokemon",
+    "expectedSubcategory": "3E"
+  },
+  {
+    "id": 111,
+    "query": "the joe rogan experience",
+    "expectedSubcategory": "3F"
+  },
+  {
+    "id": 112,
+    "query": "mrbeast",
+    "expectedSubcategory": "3F"
+  },
+  {
+    "id": 113,
+    "query": "serial podcast",
+    "expectedSubcategory": "3F"
+  },
+  {
+    "id": 114,
+    "query": "hot ones",
+    "expectedSubcategory": "3F"
+  },
+  {
+    "id": 115,
+    "query": "the daily podcast",
+    "expectedSubcategory": "3F"
+  },
+  {
+    "id": 116,
+    "query": "bigfoot",
+    "expectedSubcategory": "3G"
+  },
+  {
+    "id": 117,
+    "query": "chupacabra",
+    "expectedSubcategory": "3G"
+  },
+  {
+    "id": 118,
+    "query": "la llorona",
+    "expectedSubcategory": "3G"
+  },
+  {
+    "id": 119,
+    "query": "kraken",
+    "expectedSubcategory": "3G"
+  },
+  {
+    "id": 120,
+    "query": "slender man",
+    "expectedSubcategory": "3G"
+  },
+  {
+    "id": 121,
+    "query": "portfolio",
+    "expectedSubcategory": "4A"
+  },
+  {
+    "id": 122,
+    "query": "equity",
+    "expectedSubcategory": "4A"
+  },
+  {
+    "id": 123,
+    "query": "bond",
+    "expectedSubcategory": "4A"
+  },
+  {
+    "id": 124,
+    "query": "currency",
+    "expectedSubcategory": "4A"
+  },
+  {
+    "id": 125,
+    "query": "securities",
+    "expectedSubcategory": "4A"
+  },
+  {
+    "id": 126,
+    "query": "property",
+    "expectedSubcategory": "4B"
+  },
+  {
+    "id": 127,
+    "query": "acreage",
+    "expectedSubcategory": "4B"
+  },
+  {
+    "id": 128,
+    "query": "landlord",
+    "expectedSubcategory": "4B"
+  },
+  {
+    "id": 129,
+    "query": "residential",
+    "expectedSubcategory": "4B"
+  },
+  {
+    "id": 130,
+    "query": "estate",
+    "expectedSubcategory": "4B"
+  },
+  {
+    "id": 131,
+    "query": "precious metals",
+    "expectedSubcategory": "4C"
+  },
+  {
+    "id": 132,
+    "query": "crude oil reserves",
+    "expectedSubcategory": "4C"
+  },
+  {
+    "id": 133,
+    "query": "industrial metals",
+    "expectedSubcategory": "4C"
+  },
+  {
+    "id": 134,
+    "query": "natural resources",
+    "expectedSubcategory": "4C"
+  },
+  {
+    "id": 135,
+    "query": "grain futures",
+    "expectedSubcategory": "4C"
+  },
+  {
+    "id": 136,
+    "query": "cryptocurrency",
+    "expectedSubcategory": "4D"
+  },
+  {
+    "id": 137,
+    "query": "blockchain assets",
+    "expectedSubcategory": "4D"
+  },
+  {
+    "id": 138,
+    "query": "private equity",
+    "expectedSubcategory": "4D"
+  },
+  {
+    "id": 139,
+    "query": "token holdings",
+    "expectedSubcategory": "4D"
+  },
+  {
+    "id": 140,
+    "query": "digital wallet asset",
+    "expectedSubcategory": "4D"
+  },
+  {
+    "id": 141,
+    "query": "patent rights",
+    "expectedSubcategory": "4E"
+  },
+  {
+    "id": 142,
+    "query": "trademark portfolio",
+    "expectedSubcategory": "4E"
+  },
+  {
+    "id": 143,
+    "query": "intellectual property",
+    "expectedSubcategory": "4E"
+  },
+  {
+    "id": 144,
+    "query": "licensing rights",
+    "expectedSubcategory": "4E"
+  },
+  {
+    "id": 145,
+    "query": "trade secrets",
+    "expectedSubcategory": "4E"
+  },
+  {
+    "id": 146,
+    "query": "fine art collection",
+    "expectedSubcategory": "4F"
+  },
+  {
+    "id": 147,
+    "query": "vintage wine cellar",
+    "expectedSubcategory": "4F"
+  },
+  {
+    "id": 148,
+    "query": "luxury timepiece",
+    "expectedSubcategory": "4F"
+  },
+  {
+    "id": 149,
+    "query": "classic collector car",
+    "expectedSubcategory": "4F"
+  },
+  {
+    "id": 150,
+    "query": "rare jewelry",
+    "expectedSubcategory": "4F"
+  },
+  {
+    "id": 151,
+    "query": "granite",
+    "expectedSubcategory": "5A"
+  },
+  {
+    "id": 152,
+    "query": "limestone",
+    "expectedSubcategory": "5A"
+  },
+  {
+    "id": 153,
+    "query": "mineral",
+    "expectedSubcategory": "5A"
+  },
+  {
+    "id": 154,
+    "query": "sediment",
+    "expectedSubcategory": "5A"
+  },
+  {
+    "id": 155,
+    "query": "quartz",
+    "expectedSubcategory": "5A"
+  },
+  {
+    "id": 156,
+    "query": "timber",
+    "expectedSubcategory": "5B"
+  },
+  {
+    "id": 157,
+    "query": "cellulose",
+    "expectedSubcategory": "5B"
+  },
+  {
+    "id": 158,
+    "query": "biomass",
+    "expectedSubcategory": "5B"
+  },
+  {
+    "id": 159,
+    "query": "wool",
+    "expectedSubcategory": "5B"
+  },
+  {
+    "id": 160,
+    "query": "cotton",
+    "expectedSubcategory": "5B"
+  },
+  {
+    "id": 161,
+    "query": "isotope",
+    "expectedSubcategory": "5C"
+  },
+  {
+    "id": 162,
+    "query": "molecule",
+    "expectedSubcategory": "5C"
+  },
+  {
+    "id": 163,
+    "query": "acid",
+    "expectedSubcategory": "5C"
+  },
+  {
+    "id": 164,
+    "query": "polymer",
+    "expectedSubcategory": "5C"
+  },
+  {
+    "id": 165,
+    "query": "solvent",
+    "expectedSubcategory": "5C"
+  },
+  {
+    "id": 166,
+    "query": "graphene",
+    "expectedSubcategory": "5D"
+  },
+  {
+    "id": 167,
+    "query": "carbon composite",
+    "expectedSubcategory": "5D"
+  },
+  {
+    "id": 168,
+    "query": "titanium alloy",
+    "expectedSubcategory": "5D"
+  },
+  {
+    "id": 169,
+    "query": "aerogel",
+    "expectedSubcategory": "5D"
+  },
+  {
+    "id": 170,
+    "query": "kevlar",
+    "expectedSubcategory": "5D"
+  },
+  {
+    "id": 171,
+    "query": "plasma",
+    "expectedSubcategory": "5E"
+  },
+  {
+    "id": 172,
+    "query": "gaseous state",
+    "expectedSubcategory": "5E"
+  },
+  {
+    "id": 173,
+    "query": "steam",
+    "expectedSubcategory": "5E"
+  },
+  {
+    "id": 174,
+    "query": "atmospheric fog",
+    "expectedSubcategory": "5E"
+  },
+  {
+    "id": 175,
+    "query": "lightning bolt",
+    "expectedSubcategory": "5E"
+  },
+  {
+    "id": 176,
+    "query": "photon",
+    "expectedSubcategory": "5F"
+  },
+  {
+    "id": 177,
+    "query": "electron",
+    "expectedSubcategory": "5F"
+  },
+  {
+    "id": 178,
+    "query": "quark",
+    "expectedSubcategory": "5F"
+  },
+  {
+    "id": 179,
+    "query": "aerosol particle",
+    "expectedSubcategory": "5F"
+  },
+  {
+    "id": 180,
+    "query": "quantum particle",
+    "expectedSubcategory": "5F"
+  },
+  {
+    "id": 181,
+    "query": "art deco",
+    "expectedSubcategory": "7A"
+  },
+  {
+    "id": 182,
+    "query": "bauhaus",
+    "expectedSubcategory": "7A"
+  },
+  {
+    "id": 183,
+    "query": "minimalism",
+    "expectedSubcategory": "7A"
+  },
+  {
+    "id": 184,
+    "query": "gothic",
+    "expectedSubcategory": "7A"
+  },
+  {
+    "id": 185,
+    "query": "baroque",
+    "expectedSubcategory": "7A"
+  },
+  {
+    "id": 186,
+    "query": "renaissance",
+    "expectedSubcategory": "7B"
+  },
+  {
+    "id": 187,
+    "query": "victorian",
+    "expectedSubcategory": "7B"
+  },
+  {
+    "id": 188,
+    "query": "medieval",
+    "expectedSubcategory": "7B"
+  },
+  {
+    "id": 189,
+    "query": "antiquity",
+    "expectedSubcategory": "7B"
+  },
+  {
+    "id": 190,
+    "query": "empire",
+    "expectedSubcategory": "7B"
+  },
+  {
+    "id": 191,
+    "query": "jurassic",
+    "expectedSubcategory": "7C"
+  },
+  {
+    "id": 192,
+    "query": "ice age",
+    "expectedSubcategory": "7C"
+  },
+  {
+    "id": 193,
+    "query": "pleistocene epoch",
+    "expectedSubcategory": "7C"
+  },
+  {
+    "id": 194,
+    "query": "cambrian period",
+    "expectedSubcategory": "7C"
+  },
+  {
+    "id": 195,
+    "query": "geological millennium",
+    "expectedSubcategory": "7C"
+  },
+  {
+    "id": 196,
+    "query": "cyberpunk future",
+    "expectedSubcategory": "7D"
+  },
+  {
+    "id": 197,
+    "query": "post-apocalyptic timeline",
+    "expectedSubcategory": "7D"
+  },
+  {
+    "id": 198,
+    "query": "solarpunk era",
+    "expectedSubcategory": "7D"
+  },
+  {
+    "id": 199,
+    "query": "space age sci-fi",
+    "expectedSubcategory": "7D"
+  },
+  {
+    "id": 200,
+    "query": "dystopian future",
+    "expectedSubcategory": "7D"
+  },
+  {
+    "id": 201,
+    "query": "punk culture",
+    "expectedSubcategory": "7E"
+  },
+  {
+    "id": 202,
+    "query": "goth subculture",
+    "expectedSubcategory": "7E"
+  },
+  {
+    "id": 203,
+    "query": "sneakerhead community",
+    "expectedSubcategory": "7E"
+  },
+  {
+    "id": 204,
+    "query": "steampunk aesthetic",
+    "expectedSubcategory": "7E"
+  },
+  {
+    "id": 205,
+    "query": "skater culture",
+    "expectedSubcategory": "7E"
+  },
+  {
+    "id": 206,
+    "query": "childhood memories",
+    "expectedSubcategory": "7F"
+  },
+  {
+    "id": 207,
+    "query": "midlife phase",
+    "expectedSubcategory": "7F"
+  },
+  {
+    "id": 208,
+    "query": "empty nest chapter",
+    "expectedSubcategory": "7F"
+  },
+  {
+    "id": 209,
+    "query": "quarter-life crisis",
+    "expectedSubcategory": "7F"
+  },
+  {
+    "id": 210,
+    "query": "nostalgic reminiscence",
+    "expectedSubcategory": "7F"
+  },
+  {
+    "id": 211,
+    "query": "industrial revolution",
+    "expectedSubcategory": "7G"
+  },
+  {
+    "id": 212,
+    "query": "information age",
+    "expectedSubcategory": "7G"
+  },
+  {
+    "id": 213,
+    "query": "space race",
+    "expectedSubcategory": "7G"
+  },
+  {
+    "id": 214,
+    "query": "dot com boom",
+    "expectedSubcategory": "7G"
+  },
+  {
+    "id": 215,
+    "query": "atomic age",
+    "expectedSubcategory": "7G"
+  },
+  {
+    "id": 216,
+    "query": "existentialism",
+    "expectedSubcategory": "8A"
+  },
+  {
+    "id": 217,
+    "query": "philosophy",
+    "expectedSubcategory": "8A"
+  },
+  {
+    "id": 218,
+    "query": "marxism",
+    "expectedSubcategory": "8A"
+  },
+  {
+    "id": 219,
+    "query": "stoicism",
+    "expectedSubcategory": "8A"
+  },
+  {
+    "id": 220,
+    "query": "humanism",
+    "expectedSubcategory": "8A"
+  },
+  {
+    "id": 221,
+    "query": "constitutional doctrine",
+    "expectedSubcategory": "8B"
+  },
+  {
+    "id": 222,
+    "query": "jurisprudence",
+    "expectedSubcategory": "8B"
+  },
+  {
+    "id": 223,
+    "query": "statutory law",
+    "expectedSubcategory": "8B"
+  },
+  {
+    "id": 224,
+    "query": "tort law",
+    "expectedSubcategory": "8B"
+  },
+  {
+    "id": 225,
+    "query": "legal precedent",
+    "expectedSubcategory": "8B"
+  },
+  {
+    "id": 226,
+    "query": "biological taxonomy",
+    "expectedSubcategory": "8C"
+  },
+  {
+    "id": 227,
+    "query": "classification schema",
+    "expectedSubcategory": "8C"
+  },
+  {
+    "id": 228,
+    "query": "phylogenetics hierarchy",
+    "expectedSubcategory": "8C"
+  },
+  {
+    "id": 229,
+    "query": "index catalog",
+    "expectedSubcategory": "8C"
+  },
+  {
+    "id": 230,
+    "query": "nested taxonomy",
+    "expectedSubcategory": "8C"
+  },
+  {
+    "id": 231,
+    "query": "melancholy",
+    "expectedSubcategory": "8D"
+  },
+  {
+    "id": 232,
+    "query": "euphoria",
+    "expectedSubcategory": "8D"
+  },
+  {
+    "id": 233,
+    "query": "somatic tension",
+    "expectedSubcategory": "8D"
+  },
+  {
+    "id": 234,
+    "query": "grief feeling",
+    "expectedSubcategory": "8D"
+  },
+  {
+    "id": 235,
+    "query": "profound comfort",
+    "expectedSubcategory": "8D"
+  },
+  {
+    "id": 236,
+    "query": "morse code",
+    "expectedSubcategory": "8E"
+  },
+  {
+    "id": 237,
+    "query": "sheet music notation",
+    "expectedSubcategory": "8E"
+  },
+  {
+    "id": 238,
+    "query": "phonetic alphabet",
+    "expectedSubcategory": "8E"
+  },
+  {
+    "id": 239,
+    "query": "hieroglyphs",
+    "expectedSubcategory": "8E"
+  },
+  {
+    "id": 240,
+    "query": "binary code notation",
+    "expectedSubcategory": "8E"
+  },
+  {
+    "id": 241,
+    "query": "postmodernism",
+    "expectedSubcategory": "8F"
+  },
+  {
+    "id": 242,
+    "query": "deconstruction theory",
+    "expectedSubcategory": "8F"
+  },
+  {
+    "id": 243,
+    "query": "semiotics",
+    "expectedSubcategory": "8F"
+  },
+  {
+    "id": 244,
+    "query": "critical theory",
+    "expectedSubcategory": "8F"
+  },
+  {
+    "id": 245,
+    "query": "phenomenology",
+    "expectedSubcategory": "8F"
+  },
+  {
+    "id": 246,
+    "query": "internet slang",
+    "expectedSubcategory": "8G"
+  },
+  {
+    "id": 247,
+    "query": "regional colloquialism",
+    "expectedSubcategory": "8G"
+  },
+  {
+    "id": 248,
+    "query": "idiomatic expression",
+    "expectedSubcategory": "8G"
+  },
+  {
+    "id": 249,
+    "query": "slang jargon",
+    "expectedSubcategory": "8G"
+  },
+  {
+    "id": 250,
+    "query": "vernacular dialect",
+    "expectedSubcategory": "8G"
+  },
+  {
+    "id": 251,
+    "query": "artisan",
+    "expectedSubcategory": "9A"
+  },
+  {
+    "id": 252,
+    "query": "developer",
+    "expectedSubcategory": "9A"
+  },
+  {
+    "id": 253,
+    "query": "engineer",
+    "expectedSubcategory": "9A"
+  },
+  {
+    "id": 254,
+    "query": "chef",
+    "expectedSubcategory": "9A"
+  },
+  {
+    "id": 255,
+    "query": "architect",
+    "expectedSubcategory": "9A"
+  },
+  {
+    "id": 256,
+    "query": "archetype",
+    "expectedSubcategory": "9B"
+  },
+  {
+    "id": 257,
+    "query": "protagonist",
+    "expectedSubcategory": "9B"
+  },
+  {
+    "id": 258,
+    "query": "antagonist",
+    "expectedSubcategory": "9B"
+  },
+  {
+    "id": 259,
+    "query": "fictional character",
+    "expectedSubcategory": "9B"
+  },
+  {
+    "id": 260,
+    "query": "pop culture icon",
+    "expectedSubcategory": "9B"
+  },
+  {
+    "id": 261,
+    "query": "archivist",
+    "expectedSubcategory": "9C"
+  },
+  {
+    "id": 262,
+    "query": "curator",
+    "expectedSubcategory": "9C"
+  },
+  {
+    "id": 263,
+    "query": "tastemaker",
+    "expectedSubcategory": "9C"
+  },
+  {
+    "id": 264,
+    "query": "museum",
+    "expectedSubcategory": "9C"
+  },
+  {
+    "id": 265,
+    "query": "gallery",
+    "expectedSubcategory": "9C"
+  },
+  {
+    "id": 266,
+    "query": "actor",
+    "expectedSubcategory": "9F"
+  },
+  {
+    "id": 267,
+    "query": "performer",
+    "expectedSubcategory": "9F"
+  },
+  {
+    "id": 268,
+    "query": "entertainer",
+    "expectedSubcategory": "9F"
+  },
+  {
+    "id": 269,
+    "query": "on screen",
+    "expectedSubcategory": "9F"
+  },
+  {
+    "id": 270,
+    "query": "cast member",
+    "expectedSubcategory": "9F"
+  },
+  {
+    "id": 271,
+    "query": "musician",
+    "expectedSubcategory": "9G"
+  },
+  {
+    "id": 272,
+    "query": "vocalist",
+    "expectedSubcategory": "9G"
+  },
+  {
+    "id": 273,
+    "query": "songwriter",
+    "expectedSubcategory": "9G"
+  },
+  {
+    "id": 274,
+    "query": "recording artist",
+    "expectedSubcategory": "9G"
+  },
+  {
+    "id": 275,
+    "query": "front person",
+    "expectedSubcategory": "9G"
+  },
+  {
+    "id": 276,
+    "query": "athlete",
+    "expectedSubcategory": "9H"
+  },
+  {
+    "id": 277,
+    "query": "competitor",
+    "expectedSubcategory": "9H"
+  },
+  {
+    "id": 278,
+    "query": "sports person",
+    "expectedSubcategory": "9H"
+  },
+  {
+    "id": 279,
+    "query": "olympian",
+    "expectedSubcategory": "9H"
+  },
+  {
+    "id": 280,
+    "query": "all star",
+    "expectedSubcategory": "9H"
+  },
+  {
+    "id": 281,
+    "query": "entrepreneur",
+    "expectedSubcategory": "9I"
+  },
+  {
+    "id": 282,
+    "query": "founder",
+    "expectedSubcategory": "9I"
+  },
+  {
+    "id": 283,
+    "query": "executive",
+    "expectedSubcategory": "9I"
+  },
+  {
+    "id": 284,
+    "query": "innovator",
+    "expectedSubcategory": "9I"
+  },
+  {
+    "id": 285,
+    "query": "ceo",
+    "expectedSubcategory": "9I"
+  },
+  {
+    "id": 286,
+    "query": "statesman",
+    "expectedSubcategory": "9J"
+  },
+  {
+    "id": 287,
+    "query": "legislator",
+    "expectedSubcategory": "9J"
+  },
+  {
+    "id": 288,
+    "query": "diplomat",
+    "expectedSubcategory": "9J"
+  },
+  {
+    "id": 289,
+    "query": "public official",
+    "expectedSubcategory": "9J"
+  },
+  {
+    "id": 290,
+    "query": "governance",
+    "expectedSubcategory": "9J"
+  },
+  {
+    "id": 291,
+    "query": "advocate",
+    "expectedSubcategory": "9K"
+  },
+  {
+    "id": 292,
+    "query": "campaigner",
+    "expectedSubcategory": "9K"
+  },
+  {
+    "id": 293,
+    "query": "reformer",
+    "expectedSubcategory": "9K"
+  },
+  {
+    "id": 294,
+    "query": "humanitarian",
+    "expectedSubcategory": "9K"
+  },
+  {
+    "id": 295,
+    "query": "changemaker",
+    "expectedSubcategory": "9K"
+  },
+  {
+    "id": 296,
+    "query": "research scientist",
+    "expectedSubcategory": "9N"
+  },
+  {
+    "id": 297,
+    "query": "university scholar",
+    "expectedSubcategory": "9N"
+  },
+  {
+    "id": 298,
+    "query": "academic researcher",
+    "expectedSubcategory": "9N"
+  },
+  {
+    "id": 299,
+    "query": "laboratory scientist",
+    "expectedSubcategory": "9N"
+  },
+  {
+    "id": 300,
+    "query": "theoretical physicist",
+    "expectedSubcategory": "9N"
+  },
+  {
+    "id": 301,
+    "query": "spiritual leader",
+    "expectedSubcategory": "9O"
+  },
+  {
+    "id": 302,
+    "query": "religious cleric",
+    "expectedSubcategory": "9O"
+  },
+  {
+    "id": 303,
+    "query": "monk",
+    "expectedSubcategory": "9O"
+  },
+  {
+    "id": 304,
+    "query": "theologian",
+    "expectedSubcategory": "9O"
+  },
+  {
+    "id": 305,
+    "query": "priest",
+    "expectedSubcategory": "9O"
+  },
+  {
+    "id": 306,
+    "query": "youtuber",
+    "expectedSubcategory": "9P"
+  },
+  {
+    "id": 307,
+    "query": "streamer",
+    "expectedSubcategory": "9P"
+  },
+  {
+    "id": 308,
+    "query": "influencer",
+    "expectedSubcategory": "9P"
+  },
+  {
+    "id": 309,
+    "query": "vlogger",
+    "expectedSubcategory": "9P"
+  },
+  {
+    "id": 310,
+    "query": "content creator",
+    "expectedSubcategory": "9P"
+  },
+  {
+    "id": 311,
+    "query": "novelist",
+    "expectedSubcategory": "9Q"
+  },
+  {
+    "id": 312,
+    "query": "poet",
+    "expectedSubcategory": "9Q"
+  },
+  {
+    "id": 313,
+    "query": "playwright",
+    "expectedSubcategory": "9Q"
+  },
+  {
+    "id": 314,
+    "query": "essayist",
+    "expectedSubcategory": "9Q"
+  },
+  {
+    "id": 315,
+    "query": "literary author",
+    "expectedSubcategory": "9Q"
+  },
+  {
+    "id": 316,
+    "query": "supermodel",
+    "expectedSubcategory": "9R"
+  },
+  {
+    "id": 317,
+    "query": "runway model",
+    "expectedSubcategory": "9R"
+  },
+  {
+    "id": 318,
+    "query": "fashion ambassador",
+    "expectedSubcategory": "9R"
+  },
+  {
+    "id": 319,
+    "query": "haute couture model",
+    "expectedSubcategory": "9R"
+  },
+  {
+    "id": 320,
+    "query": "editorial model",
+    "expectedSubcategory": "9R"
+  },
+  {
+    "id": 321,
+    "query": "gala event",
+    "expectedSubcategory": "10A"
+  },
+  {
+    "id": 322,
+    "query": "broadway",
+    "expectedSubcategory": "10A"
+  },
+  {
+    "id": 323,
+    "query": "concert",
+    "expectedSubcategory": "10A"
+  },
+  {
+    "id": 324,
+    "query": "spectacle",
+    "expectedSubcategory": "10A"
+  },
+  {
+    "id": 325,
+    "query": "theater",
+    "expectedSubcategory": "10A"
+  },
+  {
+    "id": 326,
+    "query": "wedding",
+    "expectedSubcategory": "10B"
+  },
+  {
+    "id": 327,
+    "query": "celebration",
+    "expectedSubcategory": "10B"
+  },
+  {
+    "id": 328,
+    "query": "birthday",
+    "expectedSubcategory": "10B"
+  },
+  {
+    "id": 329,
+    "query": "ritual",
+    "expectedSubcategory": "10B"
+  },
+  {
+    "id": 330,
+    "query": "ceremony",
+    "expectedSubcategory": "10B"
+  },
+  {
+    "id": 331,
+    "query": "mobilization",
+    "expectedSubcategory": "10C"
+  },
+  {
+    "id": 332,
+    "query": "operation",
+    "expectedSubcategory": "10C"
+  },
+  {
+    "id": 333,
+    "query": "volunteer",
+    "expectedSubcategory": "10C"
+  },
+  {
+    "id": 334,
+    "query": "logistics",
+    "expectedSubcategory": "10C"
+  },
+  {
+    "id": 335,
+    "query": "deployment",
+    "expectedSubcategory": "10C"
+  },
+  {
+    "id": 336,
+    "query": "thunderstorm",
+    "expectedSubcategory": "10E"
+  },
+  {
+    "id": 337,
+    "query": "earthquake",
+    "expectedSubcategory": "10E"
+  },
+  {
+    "id": 338,
+    "query": "disaster",
+    "expectedSubcategory": "10E"
+  },
+  {
+    "id": 339,
+    "query": "avalanche",
+    "expectedSubcategory": "10E"
+  },
+  {
+    "id": 340,
+    "query": "eruption",
+    "expectedSubcategory": "10E"
+  },
+  {
+    "id": 341,
+    "query": "industrial disaster",
+    "expectedSubcategory": "10F"
+  },
+  {
+    "id": 342,
+    "query": "chemical spill",
+    "expectedSubcategory": "10F"
+  },
+  {
+    "id": 343,
+    "query": "viral pandemic",
+    "expectedSubcategory": "10F"
+  },
+  {
+    "id": 344,
+    "query": "nuclear fallout",
+    "expectedSubcategory": "10F"
+  },
+  {
+    "id": 345,
+    "query": "oil spill",
+    "expectedSubcategory": "10F"
+  },
+  {
+    "id": 346,
+    "query": "world war",
+    "expectedSubcategory": "10G"
+  },
+  {
+    "id": 347,
+    "query": "civil war",
+    "expectedSubcategory": "10G"
+  },
+  {
+    "id": 348,
+    "query": "revolution",
+    "expectedSubcategory": "10G"
+  },
+  {
+    "id": 349,
+    "query": "historic conflict",
+    "expectedSubcategory": "10G"
+  },
+  {
+    "id": 350,
+    "query": "geopolitical crisis",
+    "expectedSubcategory": "10G"
+  },
+  {
+    "id": 351,
+    "query": "athletic",
+    "expectedSubcategory": "11A"
+  },
+  {
+    "id": 352,
+    "query": "tournament",
+    "expectedSubcategory": "11A"
+  },
+  {
+    "id": 353,
+    "query": "championship",
+    "expectedSubcategory": "11A"
+  },
+  {
+    "id": 354,
+    "query": "referee",
+    "expectedSubcategory": "11A"
+  },
+  {
+    "id": 355,
+    "query": "league",
+    "expectedSubcategory": "11A"
+  },
+  {
+    "id": 356,
+    "query": "recreation",
+    "expectedSubcategory": "11B"
+  },
+  {
+    "id": 357,
+    "query": "leisure",
+    "expectedSubcategory": "11B"
+  },
+  {
+    "id": 358,
+    "query": "hiking",
+    "expectedSubcategory": "11B"
+  },
+  {
+    "id": 359,
+    "query": "camping",
+    "expectedSubcategory": "11B"
+  },
+  {
+    "id": 360,
+    "query": "swimming",
+    "expectedSubcategory": "11B"
+  },
+  {
+    "id": 361,
+    "query": "pottery",
+    "expectedSubcategory": "11C"
+  },
+  {
+    "id": 362,
+    "query": "knitting",
+    "expectedSubcategory": "11C"
+  },
+  {
+    "id": 363,
+    "query": "woodworking",
+    "expectedSubcategory": "11C"
+  },
+  {
+    "id": 364,
+    "query": "painting",
+    "expectedSubcategory": "11C"
+  },
+  {
+    "id": 365,
+    "query": "crafting",
+    "expectedSubcategory": "11C"
+  },
+  {
+    "id": 366,
+    "query": "gastronomy",
+    "expectedSubcategory": "11D"
+  },
+  {
+    "id": 367,
+    "query": "baking",
+    "expectedSubcategory": "11D"
+  },
+  {
+    "id": 368,
+    "query": "mixology",
+    "expectedSubcategory": "11D"
+  },
+  {
+    "id": 369,
+    "query": "culinary",
+    "expectedSubcategory": "11D"
+  },
+  {
+    "id": 370,
+    "query": "brewing",
+    "expectedSubcategory": "11D"
+  },
+  {
+    "id": 371,
+    "query": "meditation",
+    "expectedSubcategory": "11E"
+  },
+  {
+    "id": 372,
+    "query": "liturgy",
+    "expectedSubcategory": "11E"
+  },
+  {
+    "id": 373,
+    "query": "prayer",
+    "expectedSubcategory": "11E"
+  },
+  {
+    "id": 374,
+    "query": "ritualism",
+    "expectedSubcategory": "11E"
+  },
+  {
+    "id": 375,
+    "query": "worship",
+    "expectedSubcategory": "11E"
+  },
+  {
+    "id": 376,
+    "query": "instrument practice",
+    "expectedSubcategory": "11F"
+  },
+  {
+    "id": 377,
+    "query": "theatrical acting",
+    "expectedSubcategory": "11F"
+  },
+  {
+    "id": 378,
+    "query": "dance performance",
+    "expectedSubcategory": "11F"
+  },
+  {
+    "id": 379,
+    "query": "orchestral play",
+    "expectedSubcategory": "11F"
+  },
+  {
+    "id": 380,
+    "query": "stage performance",
+    "expectedSubcategory": "11F"
+  },
+  {
+    "id": 381,
+    "query": "numismatics",
+    "expectedSubcategory": "11G"
+  },
+  {
+    "id": 382,
+    "query": "memorabilia",
+    "expectedSubcategory": "11G"
+  },
+  {
+    "id": 383,
+    "query": "antiquities",
+    "expectedSubcategory": "11G"
+  },
+  {
+    "id": 384,
+    "query": "philately",
+    "expectedSubcategory": "11G"
+  },
+  {
+    "id": 385,
+    "query": "curating",
+    "expectedSubcategory": "11G"
+  },
+  {
+    "id": 386,
+    "query": "gardening",
+    "expectedSubcategory": "11H"
+  },
+  {
+    "id": 387,
+    "query": "botany",
+    "expectedSubcategory": "11H"
+  },
+  {
+    "id": 388,
+    "query": "horticulture",
+    "expectedSubcategory": "11H"
+  },
+  {
+    "id": 389,
+    "query": "landscaping",
+    "expectedSubcategory": "11H"
+  },
+  {
+    "id": 390,
+    "query": "cultivation",
+    "expectedSubcategory": "11H"
+  },
+  {
+    "id": 391,
+    "query": "strategy game",
+    "expectedSubcategory": "11I"
+  },
+  {
+    "id": 392,
+    "query": "grandmaster play",
+    "expectedSubcategory": "11I"
+  },
+  {
+    "id": 393,
+    "query": "board game",
+    "expectedSubcategory": "11I"
+  },
+  {
+    "id": 394,
+    "query": "card game",
+    "expectedSubcategory": "11I"
+  },
+  {
+    "id": 395,
+    "query": "chess match",
+    "expectedSubcategory": "11I"
+  },
+  {
+    "id": 396,
+    "query": "cinephile",
+    "expectedSubcategory": "11J"
+  },
+  {
+    "id": 397,
+    "query": "movie watching",
+    "expectedSubcategory": "11J"
+  },
+  {
+    "id": 398,
+    "query": "film streaming",
+    "expectedSubcategory": "11J"
+  },
+  {
+    "id": 399,
+    "query": "franchise tracking",
+    "expectedSubcategory": "11J"
+  },
+  {
+    "id": 400,
+    "query": "pop culture",
+    "expectedSubcategory": "11J"
+  },
+  {
+    "id": 401,
+    "query": "linguistics",
+    "expectedSubcategory": "11K"
+  },
+  {
+    "id": 402,
+    "query": "polyglot",
+    "expectedSubcategory": "11K"
+  },
+  {
+    "id": 403,
+    "query": "book reading",
+    "expectedSubcategory": "11K"
+  },
+  {
+    "id": 404,
+    "query": "studying",
+    "expectedSubcategory": "11K"
+  },
+  {
+    "id": 405,
+    "query": "self education",
+    "expectedSubcategory": "11K"
+  },
+  {
+    "id": 406,
+    "query": "audiophile",
+    "expectedSubcategory": "11L"
+  },
+  {
+    "id": 407,
+    "query": "discography",
+    "expectedSubcategory": "11L"
+  },
+  {
+    "id": 408,
+    "query": "music listening",
+    "expectedSubcategory": "11L"
+  },
+  {
+    "id": 409,
+    "query": "playlist creation",
+    "expectedSubcategory": "11L"
+  },
+  {
+    "id": 410,
+    "query": "album listening",
+    "expectedSubcategory": "11L"
+  },
+  {
+    "id": 411,
+    "query": "video game",
+    "expectedSubcategory": "11M"
+  },
+  {
+    "id": 412,
+    "query": "single player",
+    "expectedSubcategory": "11M"
+  },
+  {
+    "id": 413,
+    "query": "narrative game",
+    "expectedSubcategory": "11M"
+  },
+  {
+    "id": 414,
+    "query": "questline",
+    "expectedSubcategory": "11M"
+  },
+  {
+    "id": 415,
+    "query": "open world",
+    "expectedSubcategory": "11M"
+  },
+  {
+    "id": 416,
+    "query": "journaling",
+    "expectedSubcategory": "11N"
+  },
+  {
+    "id": 417,
+    "query": "poetry",
+    "expectedSubcategory": "11N"
+  },
+  {
+    "id": 418,
+    "query": "fiction writing",
+    "expectedSubcategory": "11N"
+  },
+  {
+    "id": 419,
+    "query": "blogging",
+    "expectedSubcategory": "11N"
+  },
+  {
+    "id": 420,
+    "query": "memoir writing",
+    "expectedSubcategory": "11N"
+  },
+  {
+    "id": 421,
+    "query": "skincare routine",
+    "expectedSubcategory": "11O"
+  },
+  {
+    "id": 422,
+    "query": "makeup art",
+    "expectedSubcategory": "11O"
+  },
+  {
+    "id": 423,
+    "query": "beauty practice",
+    "expectedSubcategory": "11O"
+  },
+  {
+    "id": 424,
+    "query": "cosmetics routine",
+    "expectedSubcategory": "11O"
+  },
+  {
+    "id": 425,
+    "query": "hair styling",
+    "expectedSubcategory": "11O"
+  },
+  {
+    "id": 426,
+    "query": "parenting practice",
+    "expectedSubcategory": "11P"
+  },
+  {
+    "id": 427,
+    "query": "family life",
+    "expectedSubcategory": "11P"
+  },
+  {
+    "id": 428,
+    "query": "child rearing",
+    "expectedSubcategory": "11P"
+  },
+  {
+    "id": 429,
+    "query": "relationship care",
+    "expectedSubcategory": "11P"
+  },
+  {
+    "id": 430,
+    "query": "parental guidance",
+    "expectedSubcategory": "11P"
+  },
+  {
+    "id": 431,
+    "query": "budget tracking",
+    "expectedSubcategory": "11Q"
+  },
+  {
+    "id": 432,
+    "query": "personal investing",
+    "expectedSubcategory": "11Q"
+  },
+  {
+    "id": 433,
+    "query": "wealth building",
+    "expectedSubcategory": "11Q"
+  },
+  {
+    "id": 434,
+    "query": "financial planning",
+    "expectedSubcategory": "11Q"
+  },
+  {
+    "id": 435,
+    "query": "side hustle",
+    "expectedSubcategory": "11Q"
+  },
+  {
+    "id": 436,
+    "query": "content creation",
+    "expectedSubcategory": "11R"
+  },
+  {
+    "id": 437,
+    "query": "youtuber vlog",
+    "expectedSubcategory": "11R"
+  },
+  {
+    "id": 438,
+    "query": "live streaming",
+    "expectedSubcategory": "11R"
+  },
+  {
+    "id": 439,
+    "query": "video creation",
+    "expectedSubcategory": "11R"
+  },
+  {
+    "id": 440,
+    "query": "vlogging practice",
+    "expectedSubcategory": "11R"
+  },
+  {
+    "id": 441,
+    "query": "pet care",
+    "expectedSubcategory": "11S"
+  },
+  {
+    "id": 442,
+    "query": "dog training",
+    "expectedSubcategory": "11S"
+  },
+  {
+    "id": 443,
+    "query": "domestic pet",
+    "expectedSubcategory": "11S"
+  },
+  {
+    "id": 444,
+    "query": "house cat",
+    "expectedSubcategory": "11S"
+  },
+  {
+    "id": 445,
+    "query": "companion dog",
+    "expectedSubcategory": "11S"
+  },
+  {
+    "id": 446,
+    "query": "workout",
+    "expectedSubcategory": "11T"
+  },
+  {
+    "id": 447,
+    "query": "nutrition tracking",
+    "expectedSubcategory": "11T"
+  },
+  {
+    "id": 448,
+    "query": "fitness goals",
+    "expectedSubcategory": "11T"
+  },
+  {
+    "id": 449,
+    "query": "meal prep",
+    "expectedSubcategory": "11T"
+  },
+  {
+    "id": 450,
+    "query": "habit tracking",
+    "expectedSubcategory": "11T"
+  },
+  {
+    "id": 451,
+    "query": "car tuning",
+    "expectedSubcategory": "11BB"
+  },
+  {
+    "id": 452,
+    "query": "auto restoration",
+    "expectedSubcategory": "11BB"
+  },
+  {
+    "id": 453,
+    "query": "track day",
+    "expectedSubcategory": "11BB"
+  },
+  {
+    "id": 454,
+    "query": "car enthusiast",
+    "expectedSubcategory": "11BB"
+  },
+  {
+    "id": 455,
+    "query": "automotive hobby",
+    "expectedSubcategory": "11BB"
+  },
+  {
+    "id": 456,
+    "query": "home repair",
+    "expectedSubcategory": "11CC"
+  },
+  {
+    "id": 457,
+    "query": "diy woodworking",
+    "expectedSubcategory": "11CC"
+  },
+  {
+    "id": 458,
+    "query": "interior styling",
+    "expectedSubcategory": "11CC"
+  },
+  {
+    "id": 459,
+    "query": "home improvement",
+    "expectedSubcategory": "11CC"
+  },
+  {
+    "id": 460,
+    "query": "furniture restoration",
+    "expectedSubcategory": "11CC"
+  },
+  {
+    "id": 461,
+    "query": "botanical remedy",
+    "expectedSubcategory": "11EE"
+  },
+  {
+    "id": 462,
+    "query": "herbal health",
+    "expectedSubcategory": "11EE"
+  },
+  {
+    "id": 463,
+    "query": "plant medicine",
+    "expectedSubcategory": "11EE"
+  },
+  {
+    "id": 464,
+    "query": "biological signaling",
+    "expectedSubcategory": "11EE"
+  },
+  {
+    "id": 465,
+    "query": "natural protocol",
+    "expectedSubcategory": "11EE"
+  },
+  {
+    "id": 466,
+    "query": "physics degree",
+    "expectedSubcategory": "12A"
+  },
+  {
+    "id": 467,
+    "query": "university",
+    "expectedSubcategory": "12A"
+  },
+  {
+    "id": 468,
+    "query": "physics",
+    "expectedSubcategory": "12A"
+  },
+  {
+    "id": 469,
+    "query": "biology",
+    "expectedSubcategory": "12A"
+  },
+  {
+    "id": 470,
+    "query": "chemistry",
+    "expectedSubcategory": "12A"
+  },
+  {
+    "id": 471,
+    "query": "psychology",
+    "expectedSubcategory": "12B"
+  },
+  {
+    "id": 472,
+    "query": "sociology",
+    "expectedSubcategory": "12B"
+  },
+  {
+    "id": 473,
+    "query": "cognitive model",
+    "expectedSubcategory": "12B"
+  },
+  {
+    "id": 474,
+    "query": "behavioral economics",
+    "expectedSubcategory": "12B"
+  },
+  {
+    "id": 475,
+    "query": "consciousness theory",
+    "expectedSubcategory": "12B"
+  },
+  {
+    "id": 476,
+    "query": "geometry",
+    "expectedSubcategory": "12C"
+  },
+  {
+    "id": 477,
+    "query": "proof",
+    "expectedSubcategory": "12C"
+  },
+  {
+    "id": 478,
+    "query": "computer science",
+    "expectedSubcategory": "12C"
+  },
+  {
+    "id": 479,
+    "query": "systems theory",
+    "expectedSubcategory": "12C"
+  },
+  {
+    "id": 480,
+    "query": "statistics",
+    "expectedSubcategory": "12C"
+  },
+  {
+    "id": 481,
+    "query": "history discipline",
+    "expectedSubcategory": "12D"
+  },
+  {
+    "id": 482,
+    "query": "philosophy field",
+    "expectedSubcategory": "12D"
+  },
+  {
+    "id": 483,
+    "query": "literary studies",
+    "expectedSubcategory": "12D"
+  },
+  {
+    "id": 484,
+    "query": "art history",
+    "expectedSubcategory": "12D"
+  },
+  {
+    "id": 485,
+    "query": "cultural studies",
+    "expectedSubcategory": "12D"
+  },
+  {
+    "id": 486,
+    "query": "medical field",
+    "expectedSubcategory": "12E"
+  },
+  {
+    "id": 487,
+    "query": "clinical care",
+    "expectedSubcategory": "12E"
+  },
+  {
+    "id": 488,
+    "query": "patient treatment",
+    "expectedSubcategory": "12E"
+  },
+  {
+    "id": 489,
+    "query": "engineering discipline",
+    "expectedSubcategory": "12E"
+  },
+  {
+    "id": 490,
+    "query": "legal discipline",
+    "expectedSubcategory": "12E"
+  },
+  {
+    "id": 491,
+    "query": "military history",
+    "expectedSubcategory": "12F"
+  },
+  {
+    "id": 492,
+    "query": "historical research",
+    "expectedSubcategory": "12F"
+  },
+  {
+    "id": 493,
+    "query": "historiography",
+    "expectedSubcategory": "12F"
+  },
+  {
+    "id": 494,
+    "query": "historic battle",
+    "expectedSubcategory": "12F"
+  },
+  {
+    "id": 495,
+    "query": "military historiography",
+    "expectedSubcategory": "12F"
+  },
+  {
+    "id": 496,
+    "query": "compliance",
+    "expectedSubcategory": "12G"
+  },
+  {
+    "id": 497,
+    "query": "filing",
+    "expectedSubcategory": "12G"
+  },
+  {
+    "id": 498,
+    "query": "protocol",
+    "expectedSubcategory": "12G"
+  },
+  {
+    "id": 499,
+    "query": "regulation",
+    "expectedSubcategory": "12G"
+  },
+  {
+    "id": 500,
+    "query": "bureaucracy",
+    "expectedSubcategory": "12G"
+  },
+  {
+    "id": 501,
+    "query": "pedagogy",
+    "expectedSubcategory": "12H"
+  },
+  {
+    "id": 502,
+    "query": "curriculum design",
+    "expectedSubcategory": "12H"
+  },
+  {
+    "id": 503,
+    "query": "learning sciences",
+    "expectedSubcategory": "12H"
+  },
+  {
+    "id": 504,
+    "query": "educational theory",
+    "expectedSubcategory": "12H"
+  },
+  {
+    "id": 505,
+    "query": "instructional technology",
+    "expectedSubcategory": "12H"
+  },
+  {
+    "id": 506,
+    "query": "climatology",
+    "expectedSubcategory": "12I"
+  },
+  {
+    "id": 507,
+    "query": "meteorology",
+    "expectedSubcategory": "12I"
+  },
+  {
+    "id": 508,
+    "query": "oceanography",
+    "expectedSubcategory": "12I"
+  },
+  {
+    "id": 509,
+    "query": "geology",
+    "expectedSubcategory": "12I"
+  },
+  {
+    "id": 510,
+    "query": "hydrology",
+    "expectedSubcategory": "12I"
+  },
+  {
+    "id": 511,
+    "query": "agronomy",
+    "expectedSubcategory": "12J"
+  },
+  {
+    "id": 512,
+    "query": "animal husbandry",
+    "expectedSubcategory": "12J"
+  },
+  {
+    "id": 513,
+    "query": "veterinary medicine",
+    "expectedSubcategory": "12J"
+  },
+  {
+    "id": 514,
+    "query": "crop science",
+    "expectedSubcategory": "12J"
+  },
+  {
+    "id": 515,
+    "query": "horticulture science",
+    "expectedSubcategory": "12J"
+  },
+  {
+    "id": 516,
+    "query": "mass communication",
+    "expectedSubcategory": "12K"
+  },
+  {
+    "id": 517,
+    "query": "journalism studies",
+    "expectedSubcategory": "12K"
+  },
+  {
+    "id": 518,
+    "query": "media theory",
+    "expectedSubcategory": "12K"
+  },
+  {
+    "id": 519,
+    "query": "public relations research",
+    "expectedSubcategory": "12K"
+  },
+  {
+    "id": 520,
+    "query": "rhetoric",
+    "expectedSubcategory": "12K"
+  },
+  {
+    "id": 521,
+    "query": "inflation",
+    "expectedSubcategory": "12L"
+  },
+  {
+    "id": 522,
+    "query": "recession",
+    "expectedSubcategory": "12L"
+  },
+  {
+    "id": 523,
+    "query": "GDP",
+    "expectedSubcategory": "12L"
+  },
+  {
+    "id": 524,
+    "query": "unemployment rate",
+    "expectedSubcategory": "12L"
+  },
+  {
+    "id": 525,
+    "query": "interest rate",
+    "expectedSubcategory": "12L"
+  },
+  {
+    "id": 526,
+    "query": "compiler",
+    "expectedSubcategory": "13A"
+  },
+  {
+    "id": 527,
+    "query": "algorithm",
+    "expectedSubcategory": "13A"
+  },
+  {
+    "id": 528,
+    "query": "script",
+    "expectedSubcategory": "13A"
+  },
+  {
+    "id": 529,
+    "query": "codebase",
+    "expectedSubcategory": "13A"
+  },
+  {
+    "id": 530,
+    "query": "program",
+    "expectedSubcategory": "13A"
+  },
+  {
+    "id": 531,
+    "query": "consumer electronics",
+    "expectedSubcategory": "13B"
+  },
+  {
+    "id": 532,
+    "query": "operating system",
+    "expectedSubcategory": "13B"
+  },
+  {
+    "id": 533,
+    "query": "personal computer",
+    "expectedSubcategory": "13B"
+  },
+  {
+    "id": 534,
+    "query": "smartphone hardware",
+    "expectedSubcategory": "13B"
+  },
+  {
+    "id": 535,
+    "query": "tablet device",
+    "expectedSubcategory": "13B"
+  },
+  {
+    "id": 536,
+    "query": "machine learning",
+    "expectedSubcategory": "13C"
+  },
+  {
+    "id": 537,
+    "query": "neural network",
+    "expectedSubcategory": "13C"
+  },
+  {
+    "id": 538,
+    "query": "ai model",
+    "expectedSubcategory": "13C"
+  },
+  {
+    "id": 539,
+    "query": "autonomous agent",
+    "expectedSubcategory": "13C"
+  },
+  {
+    "id": 540,
+    "query": "deep learning",
+    "expectedSubcategory": "13C"
+  },
+  {
+    "id": 541,
+    "query": "cloud server",
+    "expectedSubcategory": "13D"
+  },
+  {
+    "id": 542,
+    "query": "cybersecurity",
+    "expectedSubcategory": "13D"
+  },
+  {
+    "id": 543,
+    "query": "database engine",
+    "expectedSubcategory": "13D"
+  },
+  {
+    "id": 544,
+    "query": "network protocol",
+    "expectedSubcategory": "13D"
+  },
+  {
+    "id": 545,
+    "query": "devops",
+    "expectedSubcategory": "13D"
+  },
+  {
+    "id": 546,
+    "query": "microprocessor",
+    "expectedSubcategory": "13E"
+  },
+  {
+    "id": 547,
+    "query": "circuit board",
+    "expectedSubcategory": "13E"
+  },
+  {
+    "id": 548,
+    "query": "semiconductor",
+    "expectedSubcategory": "13E"
+  },
+  {
+    "id": 549,
+    "query": "embedded system",
+    "expectedSubcategory": "13E"
+  },
+  {
+    "id": 550,
+    "query": "robotics",
+    "expectedSubcategory": "13E"
+  },
+  {
+    "id": 551,
+    "query": "web app",
+    "expectedSubcategory": "13F"
+  },
+  {
+    "id": 552,
+    "query": "mobile framework",
+    "expectedSubcategory": "13F"
+  },
+  {
+    "id": 553,
+    "query": "frontend",
+    "expectedSubcategory": "13F"
+  },
+  {
+    "id": 554,
+    "query": "backend",
+    "expectedSubcategory": "13F"
+  },
+  {
+    "id": 555,
+    "query": "rest api",
+    "expectedSubcategory": "13F"
+  },
+  {
+    "id": 556,
+    "query": "blockchain",
+    "expectedSubcategory": "13G"
+  },
+  {
+    "id": 557,
+    "query": "nft",
+    "expectedSubcategory": "13G"
+  },
+  {
+    "id": 558,
+    "query": "domain name",
+    "expectedSubcategory": "13G"
+  },
+  {
+    "id": 559,
+    "query": "wallet",
+    "expectedSubcategory": "13G"
+  },
+  {
+    "id": 560,
+    "query": "ledger",
+    "expectedSubcategory": "13G"
+  },
+  {
+    "id": 561,
+    "query": "hardware modding",
+    "expectedSubcategory": "13H"
+  },
+  {
+    "id": 562,
+    "query": "electronics tinkering",
+    "expectedSubcategory": "13H"
+  },
+  {
+    "id": 563,
+    "query": "diy computing",
+    "expectedSubcategory": "13H"
+  },
+  {
+    "id": 564,
+    "query": "maker hardware",
+    "expectedSubcategory": "13H"
+  },
+  {
+    "id": 565,
+    "query": "circuit building",
+    "expectedSubcategory": "13H"
+  },
+  {
+    "id": 566,
+    "query": "automation",
+    "expectedSubcategory": "13I"
+  },
+  {
+    "id": 567,
+    "query": "pipeline",
+    "expectedSubcategory": "13I"
+  },
+  {
+    "id": 568,
+    "query": "trigger",
+    "expectedSubcategory": "13I"
+  },
+  {
+    "id": 569,
+    "query": "workflow",
+    "expectedSubcategory": "13I"
+  },
+  {
+    "id": 570,
+    "query": "integration",
+    "expectedSubcategory": "13I"
+  },
+  {
+    "id": 571,
+    "query": "tokyo city",
+    "expectedSubcategory": "1A"
+  },
+  {
+    "id": 572,
+    "query": "the grand canyon",
+    "expectedSubcategory": "1B"
+  },
+  {
+    "id": 573,
+    "query": "kitchen room",
+    "expectedSubcategory": "1C"
+  },
+  {
+    "id": 574,
+    "query": "united states of america",
+    "expectedSubcategory": "1D"
+  },
+  {
+    "id": 575,
+    "query": "planet mars",
+    "expectedSubcategory": "1E"
+  },
+  {
+    "id": 576,
+    "query": "louvre museum",
+    "expectedSubcategory": "1F"
+  },
+  {
+    "id": 577,
+    "query": "chanel fashion",
+    "expectedSubcategory": "2A"
+  },
+  {
+    "id": 578,
+    "query": "toyota car",
+    "expectedSubcategory": "2C"
+  },
+  {
+    "id": 579,
+    "query": "berkshire hathaway inc",
+    "expectedSubcategory": "2D"
+  },
+  {
+    "id": 580,
+    "query": "nike shoes",
+    "expectedSubcategory": "2E"
+  },
+  {
+    "id": 581,
+    "query": "marriott hotel",
+    "expectedSubcategory": "2H"
+  },
+  {
+    "id": 582,
+    "query": "mcdonalds restaurant",
+    "expectedSubcategory": "2I"
+  },
+  {
+    "id": 583,
+    "query": "cnn news",
+    "expectedSubcategory": "2J"
+  },
+  {
+    "id": 584,
+    "query": "apple technology",
+    "expectedSubcategory": "2K"
+  },
+  {
+    "id": 585,
+    "query": "harry potter book",
+    "expectedSubcategory": "3A"
+  }
+]

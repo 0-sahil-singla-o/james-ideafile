@@ -1,0 +1,44 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "gemini:cache:status": "ts-node scripts/geminiCache.ts status",
+    "gemini:cache:create": "ts-node scripts/geminiCache.ts create",
+    "gemini:cache:delete": "ts-node scripts/geminiCache.ts delete",
+    "benchmark:13category": "ts-node -T total13category.ts",
+    "benchmark:585": "ts-node -T run_585_benchmark.ts",
+    "benchmark:300": "ts-node -T run_300_client_benchmark.ts",
+    "test:failed": "ts-node -T test_failed_queries.ts",
+    "test_failed_queries.ts": "ts-node -T test_failed_queries.ts",
+    "test_failed_queries": "ts-node -T test_failed_queries.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@xenova/transformers": "^2.17.2",
+    "axios": "^1.16.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "helmet": "^8.2.0",
+    "mongoose": "^9.6.3",
+    "morgan": "^1.10.1",
+    "redis": "^6.0.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/morgan": "^1.9.10",
+    "@types/node": "^25.9.1",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^6.0.3"
+  }
+}
